@@ -1,0 +1,2 @@
+# Evaluation evidence
+Root CSVs and metrics are from expanded classical experiments. `neural/` and `neural_repeat/` contain aggregate results and stage status from two user-executed Colab runs of the pre-refinement workflow. `summarization/` contains the later extractive evaluation. `local_rerun/`, `neural_rerun/` and `summarization_rerun/` are ignored so historic results are not overwritten. Article-level outputs are retained privately. Historical `metrics.json` refers to the earlier classical experiment, before neural runs succeeded.

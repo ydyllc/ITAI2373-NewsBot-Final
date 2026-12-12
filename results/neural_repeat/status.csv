@@ -1,0 +1,7 @@
+stage,status,seconds,detail
+preflight,EXECUTED,0.032,See outputs; execution is not a quality guarantee.
+minilm,EXECUTED,71.551,See outputs; execution is not a quality guarantee.
+flan_t5,EXECUTED,13.732,See outputs; execution is not a quality guarantee.
+marianmt,EXECUTED,12.05,See outputs; execution is not a quality guarantee.
+spacy_ner,EXECUTED,94.357,See outputs; execution is not a quality guarantee.
+integration,EXECUTED,14.847,See outputs; execution is not a quality guarantee.

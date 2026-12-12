@@ -1,0 +1,7 @@
+training,model,cv_macro_f1
+Original HuffPost,NB,0.6679627510242788
+Original HuffPost,LinearSVC,0.6547682567776221
+Expanded HuffPost,NB,0.7559286642123162
+Expanded HuffPost,LinearSVC,0.7579668912786919
+Expanded + BBC,NB,0.7977174994210235
+Expanded + BBC,LinearSVC,0.8027883871624133

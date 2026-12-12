@@ -1,0 +1,10 @@
+{
+  "cases": 6,
+  "comparison": "Same six BBC reference fixtures; historical FLAN-T5 outputs versus new local extractive summaries. Baseline ROUGE reproduced exactly. Not an independent test or neural rerun.",
+  "flan_rouge1": 0.28352317444353387,
+  "extractive_rouge1": 0.365111235254621,
+  "flan_rougeL": 0.2243361825736152,
+  "extractive_rougeL": 0.2777054385981305,
+  "flan_ratio": 0.0747990979963276,
+  "extractive_ratio": 0.2658811692392123
+}

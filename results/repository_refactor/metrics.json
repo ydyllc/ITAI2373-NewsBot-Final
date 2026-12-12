@@ -1,0 +1,9 @@
+{
+  "checks": 16,
+  "passed": 16,
+  "known_name_mentions": 946,
+  "unique_cooccurrence_edges": 27,
+  "records_with_known_mentions": 751,
+  "wall_seconds": 17.90860020800028,
+  "ner_limit": "curated known-name matcher only; not general NER accuracy or factual relationship extraction"
+}

@@ -1,0 +1,73 @@
+{
+  "preflight": {
+    "records": 7440,
+    "dataset_sha256": "c8ddcb94bd01fab4fbedf4fda5d356e744d53c0f6b2aacaff79adeb40f40c252",
+    "query_fixtures": 14,
+    "summary_references": 6,
+    "translation_fixtures": 12,
+    "ner_fixtures": 6,
+    "source_counts": {
+      "HuffPost": 6000,
+      "BBC": 1440
+    }
+  },
+  "minilm": {
+    "articles": 7440,
+    "passages": 13798,
+    "dimension": 384,
+    "known_item_hit_at_5_and_mrr": {
+      "MiniLM": {
+        "hit_at_5": 0.7142857142857143,
+        "reciprocal_rank": 0.6071428571428571
+      },
+      "TFIDF_LSA": {
+        "hit_at_5": 0.14285714285714285,
+        "reciprocal_rank": 0.05952380952380952
+      }
+    },
+    "note": "Authored known-item queries; not exhaustive relevance judgments."
+  },
+  "flan_t5": {
+    "mean_rouge1": 0.28352317444353387,
+    "mean_rougeL": 0.2243361825736152,
+    "mean_compression_ratio": 0.07479909799632763,
+    "cases": 6,
+    "factual_consistency": "Not automatically established; review summaries against originals."
+  },
+  "marianmt": {
+    "scores": {
+      "es": {
+        "BLEU": 55.97838593226993,
+        "chrF": 79.92881609247499,
+        "detection_accuracy": 1.0
+      },
+      "fr": {
+        "BLEU": 57.819439304798664,
+        "chrF": 77.7666456416712,
+        "detection_accuracy": 1.0
+      }
+    },
+    "cases": 12,
+    "note": "Small authored reference fixtures; not a representative multilingual corpus."
+  },
+  "spacy_ner": {
+    "records_processed": 7440,
+    "mentions": 56712,
+    "unique_edges": 13694,
+    "fixture_ner": {
+      "precision": 0.9230769230769231,
+      "recall": 0.9230769230769231,
+      "f1": 0.9230769230769231
+    },
+    "fixture_cooccurrence": {
+      "precision": 0.8571428571428571,
+      "recall": 1.0,
+      "f1": 0.9230769230769231
+    },
+    "note": "Exact surface/type fixture metrics only. Co-occurrence is not a factual relationship."
+  },
+  "integration": {
+    "passed": 7,
+    "total": 7
+  }
+}

@@ -1,0 +1,17 @@
+check,status
+7440 records indexed,PASS
+BBC dates remain unknown,PASS
+all topics finite and present,PASS
+both sources searchable,PASS
+nonsense query returns no hits,PASS
+technology query filters,PASS
+summarize followup with string ID,PASS
+session isolation,PASS
+date filter excludes unknown BBC dates,PASS
+recommendation filters,PASS
+article analysis returns summary and margins,PASS
+translation fixture explicitly offline,PASS
+Trump Tower not person,PASS
+co-occurrence fixture expected edge,PASS
+no cross sentence edge,PASS
+real corpus co-occurrences produced,PASS

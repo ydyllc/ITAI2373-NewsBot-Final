@@ -1,0 +1,8 @@
+test,status,detail
+English article,PASS,
+Spanish to analysis,PASS,
+French to analysis,PASS,
+Search returns matches,PASS,
+Follow-up summary,PASS,
+Historical trend,PASS,
+Reset context,PASS,

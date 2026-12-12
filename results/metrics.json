@@ -1,0 +1,107 @@
+{
+  "dataset": {
+    "raw_huffpost": 209527,
+    "selected_before_cleaning": 85838,
+    "eligible_huffpost": 75222,
+    "original": 2000,
+    "extra_huffpost": 4000,
+    "bbc_labeled_raw": 1490,
+    "bbc_eligible": 1440,
+    "bbc_unlabeled_excluded": 735,
+    "combined": 7440,
+    "missing_dates": 1440,
+    "duplicates": 0,
+    "original_average_words": 30.696,
+    "original_min_words": 15,
+    "categories": {
+      "Sports": 1341,
+      "Finance": 1337,
+      "Politics": 1265,
+      "Entertainment": 1262,
+      "Technology": 1236,
+      "Wellness": 999
+    },
+    "sources": {
+      "HuffPost": 6000,
+      "BBC": 1440
+    }
+  },
+  "classification": [
+    {
+      "training": "Original HuffPost",
+      "model": "NB",
+      "cv_macro_f1": 0.6679627510242788,
+      "train_n": 1600,
+      "test": "HuffPost",
+      "test_n": 400,
+      "accuracy": 0.7,
+      "macro_f1": 0.6961797236226007
+    },
+    {
+      "training": "Original HuffPost",
+      "model": "NB",
+      "cv_macro_f1": 0.6679627510242788,
+      "train_n": 1600,
+      "test": "BBC",
+      "test_n": 288,
+      "accuracy": 0.7256944444444444,
+      "macro_f1": 0.7530067799170789
+    },
+    {
+      "training": "Expanded HuffPost",
+      "model": "LinearSVC",
+      "cv_macro_f1": 0.7579668912786919,
+      "train_n": 5600,
+      "test": "HuffPost",
+      "test_n": 400,
+      "accuracy": 0.7725,
+      "macro_f1": 0.7716641110950473
+    },
+    {
+      "training": "Expanded HuffPost",
+      "model": "LinearSVC",
+      "cv_macro_f1": 0.7579668912786919,
+      "train_n": 5600,
+      "test": "BBC",
+      "test_n": 288,
+      "accuracy": 0.7951388888888888,
+      "macro_f1": 0.8147601337274315
+    },
+    {
+      "training": "Expanded + BBC",
+      "model": "LinearSVC",
+      "cv_macro_f1": 0.8027883871624133,
+      "train_n": 6752,
+      "test": "HuffPost",
+      "test_n": 400,
+      "accuracy": 0.7775,
+      "macro_f1": 0.7758948436844223
+    },
+    {
+      "training": "Expanded + BBC",
+      "model": "LinearSVC",
+      "cv_macro_f1": 0.8027883871624133,
+      "train_n": 6752,
+      "test": "BBC",
+      "test_n": 288,
+      "accuracy": 0.96875,
+      "macro_f1": 0.9697025709239868
+    }
+  ],
+  "retrieval_category_precision_at_5_proxy": 0.7,
+  "LDA": {
+    "records": 7440,
+    "topics": 8,
+    "vocab": 5000,
+    "cluster_silhouette_sample": 0.2639940564651401
+  },
+  "NMF": {
+    "records": 7440,
+    "topics": 8,
+    "vocab": 5000,
+    "reconstruction_error": 84.75816518399084,
+    "iterations": 98
+  },
+  "wall_seconds": 25.621637198999963,
+  "neural_validation": "Not executed: weights/packages absent and network DNS failed"
+}

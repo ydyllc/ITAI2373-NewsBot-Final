@@ -1,0 +1,14 @@
+{
+  "python": "3.13.5",
+  "libraries": {
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "scikit-learn": "1.8.0",
+    "textblob": "0.19.0",
+    "spacy": "3.8.11",
+    "nltk": "3.9.2",
+    "nbformat": "5.10.4"
+  },
+  "streamlit": "not installed / rendering unverified",
+  "neural_inference": "not rerun after refactor"
+}
