@@ -1,0 +1,2 @@
+# AI assistance disclosure
+ChatGPT assisted with code generation, debugging, synthetic fixtures, local data preparation and validation, model integration, testing, summary-quality review, web app and repository organization. Raymond Newton provided the project requirements, notebooks and data archives, directed the scope, and performed the two Colab neural runs. Original neural results are kept separate from post-run refinements. The student should review and amend this disclosure to reflect actual work before submission.

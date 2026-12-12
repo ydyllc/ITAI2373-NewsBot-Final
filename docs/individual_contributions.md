@@ -1,0 +1,2 @@
+# Contributions
+Raymond Newton — ITAI 2373. Project builds on the earlier independent NewsBot implementation. Student supplied the original datasets and executed two Colab neural validation runs. AI-assisted development included code drafting, testing, refactoring, evaluation interpretation and documentation. Student should verify this statement and add actual group contributions if applicable before submission. No other teammate work is asserted.

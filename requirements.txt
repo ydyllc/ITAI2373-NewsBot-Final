@@ -1,0 +1,3 @@
+-r NewsBot_Web_App/requirements.txt
+nltk>=3.9,<4
+nbformat>=5.10,<6

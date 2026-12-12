@@ -1,0 +1,4 @@
+-r requirements.txt
+-r NewsBot_Web_App/requirements-neural.txt
+rouge-score>=0.1.2,<1
+sacrebleu>=2.4,<3
