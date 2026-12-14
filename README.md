@@ -1,7 +1,7 @@
 # NewsBot Intelligence System 2.0
 **Raymond Newton | ITAI 2373 — Natural Language Processing**
 
-NewsBot is a multi-source historical news intelligence prototype for classification, topic discovery, sentiment, entity inspection, multilingual analysis and conversational retrieval. The extra-credit Streamlit interface adds batch analysis, visualization, export and rule-based personalization. It is not a live news feed or fact checker.
+NewsBot is a multi-source historical news intelligence prototype for classification, topic discovery, sentiment, entity inspection, multilingual analysis and conversational retrieval. The extra-credit Streamlit interface adds batch analysis, visualization, export and rule-based personalization. The experimental RSS research page adds on-demand BBC News snapshots and descriptive headline-term comparisons. It is not a continuous news monitor, forecast, or fact checker.
 
 ## From midterm to final
 | Metric | Result |
@@ -41,10 +41,10 @@ Optional neural dependencies: `python -m pip install -r requirements-neural.txt`
 - `NewsBot_Web_App/` — extra-credit Streamlit app. `reports/` and `presentation/` — slots for required final academic files.
 
 ## Current repository verification
-The modular refactor passed **18/18 regression and summarization tests** and **16/16 real-corpus integration checks**. See [refactor verification](docs/validation/repository_refactor.md). The public notebooks have had saved outputs removed; prior measured aggregate evidence and charts remain in `results/`. Required PDF reports and presentation are not yet finalized.
+The modular refactor passed **18/18 regression and summarization tests** and **16/16 real-corpus integration checks**. See [refactor verification](docs/validation/repository_refactor.md). The public notebooks have had saved outputs removed; prior measured aggregate evidence and charts remain in `results/`. The academic PDFs have been prepared separately; the presentation remains pending.
 
 ## Extra credit
-Streamlit deployment entry: `NewsBot_Web_App/app.py`. See [deployment instructions](docs/deployment_guide.md). Personalization uses explicit categories, sentiment and keywords, not a trained recommender. Deployment and final live demonstration are unverified; bonus awards are at instructor discretion.
+Streamlit deployment entry: `NewsBot_Web_App/app.py`. See [deployment instructions](docs/deployment_guide.md). Personalization uses explicit categories, sentiment and keywords, not a trained recommender. The original interface is deployed at [NewsBot Intelligence 2.0](https://newsbot-intelligence-2.streamlit.app/) (dashboard shown in the owner’s screenshot). Full hosted neural inference and the new RSS page have not been verified. The [research extension notes](docs/research_extensions.md) document the new feature and local tests. Bonus awards are at instructor discretion.
 
 ## Limitations and attribution
 Historical HuffPost and BBC sources have different lengths, dates and category coverage. Sentiment is an estimate, SVC margins are not probabilities, and entity co-occurrence does not prove a relationship. Offline translation is fixture-only; full neural models require downloads. See [AI assistance](AI_usage_log.md), [contributions](docs/individual_contributions.md), and source links in [data](data/README.md).
