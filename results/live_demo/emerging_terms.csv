@@ -1,0 +1,11 @@
+term,recent_documents,baseline_documents,recent_total,baseline_total,recent_pct,baseline_pct,difference_pp
+serbia,4,0,32,41,12.5,0.0,12.5
+christmas,5,2,32,41,15.625,4.878,10.747
+blast,3,0,32,41,9.375,0.0,9.375
+india,3,0,32,41,9.375,0.0,9.375
+displaced,2,0,32,41,6.25,0.0,6.25
+explosion,2,0,32,41,6.25,0.0,6.25
+rises,2,0,32,41,6.25,0.0,6.25
+killed,3,2,32,41,9.375,4.878,4.497
+aged,2,1,32,41,6.25,2.439,3.811
+dies,2,1,32,41,6.25,2.439,3.811

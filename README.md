@@ -38,13 +38,18 @@ Optional neural dependencies: `python -m pip install -r requirements-neural.txt`
 - `data/` — authorized dataset preparation instructions.
 - `results/` — aggregate classical and neural validation evidence; raw per-record outputs remain private.
 - `docs/` — [architecture](docs/technical_documentation.md), [Python API](docs/api_reference.md), [user guide](docs/user_guide.md), [deployment](docs/deployment_guide.md), [neural evidence](docs/validation/NewsBot_Neural_Validation_Evidence_Review.md) and [summary evaluation](docs/validation/summarization_evaluation.md).
-- `NewsBot_Web_App/` — extra-credit Streamlit app. `reports/` and `presentation/` — slots for required final academic files.
+- `NewsBot_Web_App/` — extra-credit Streamlit app. `reports/` — final academic PDFs; `presentation/` — presentation materials.
 
 ## Current repository verification
-The modular refactor passed **18/18 regression and summarization tests** and **16/16 real-corpus integration checks**. See [refactor verification](docs/validation/repository_refactor.md). The public notebooks have had saved outputs removed; prior measured aggregate evidence and charts remain in `results/`. The academic PDFs have been prepared separately; the presentation remains pending.
+The modular refactor passed **18/18 regression and summarization tests** and **16/16 real-corpus integration checks**. See [refactor verification](docs/validation/repository_refactor.md). The public notebooks have had saved outputs removed; prior measured aggregate evidence and charts remain in `results/`. The research extension passed 28/28 local regression tests (including 18 prior tests). See the [live deployment evidence](docs/validation/live_deployment_evidence.md).
 
 ## Extra credit
-Streamlit deployment entry: `NewsBot_Web_App/app.py`. See [deployment instructions](docs/deployment_guide.md). Personalization uses explicit categories, sentiment and keywords, not a trained recommender. The original interface is deployed at [NewsBot Intelligence 2.0](https://newsbot-intelligence-2.streamlit.app/) (dashboard shown in the owner’s screenshot). Full hosted neural inference and the new RSS page have not been verified. The [research extension notes](docs/research_extensions.md) document the new feature and local tests. Bonus awards are at instructor discretion.
+Live application: [NewsBot Intelligence 2.0](https://newsbot-intelligence-2.streamlit.app/). Deployment entry: `NewsBot_Web_App/app.py`. The December 13 demonstration retrieved 88 unique BBC RSS entries across three feeds, displayed live analysis charts and emerging terms, and compared the current snapshot against the 7,440-record historical archive. See [research extension notes](docs/research_extensions.md), [live evidence](docs/validation/live_deployment_evidence.md) and [deployment instructions](docs/deployment_guide.md). Personalization is rule-based. Hosted demonstrations use the local engine; the neural evaluation is recorded in Colab. Bonus awards are at instructor discretion.
+
+## Academic reports
+- [Technical documentation](reports/FP_TechnicalDoc_RaymondNewton_Independent_ITAI2373.pdf)
+- [Executive summary](reports/FP_ExecutiveSummary_RaymondNewton_Independent_ITAI2373.pdf)
+- [Reflective journal](reports/FP_ReflectiveJournal_Independent_ITAI2373.pdf)
 
 ## Limitations and attribution
 Historical HuffPost and BBC sources have different lengths, dates and category coverage. Sentiment is an estimate, SVC margins are not probabilities, and entity co-occurrence does not prove a relationship. Offline translation is fixture-only; full neural models require downloads. See [AI assistance](AI_usage_log.md), [contributions](docs/individual_contributions.md), and source links in [data](data/README.md).

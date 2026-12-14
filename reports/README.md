@@ -1,1 +1,4 @@
-Required academic PDF reports and reflective journal have not yet been finalized. Add the final files here after review; do not mistake Markdown technical notes for submission PDFs.
+# Academic reports
+- [Technical documentation](FP_TechnicalDoc_RaymondNewton_Independent_ITAI2373.pdf)
+- [Executive summary](FP_ExecutiveSummary_RaymondNewton_Independent_ITAI2373.pdf)
+- [Reflective journal](FP_ReflectiveJournal_Independent_ITAI2373.pdf)

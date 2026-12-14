@@ -7,4 +7,6 @@
 
 ## Research extension update
 - Added bounded BBC RSS retrieval, local analysis, descriptive emerging headline terms and archive comparisons.
-- Added ten automated research tests; live RSS and hosted rendering remain unverified.
+- Added ten automated research tests; the deployed RSS page returned 88 unique entries and rendered archive comparisons on December 13, 2026.
+
+- Updated academic reports and deployment evidence with observed results.
